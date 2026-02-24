@@ -1,0 +1,100 @@
+body{
+    margin: 0;
+    background-color: rgb(34, 37, 38);
+}
+header{
+    color: hsl(65, 81%, 46%);
+    text-align: center;
+    margin:0;
+}
+.navbar ul{
+    background-color: hsl(198, 53%, 54%);
+    padding:0;
+    margin:0;
+    list-style-type: none;
+      overflow:hidden;
+}
+.navbar a{
+    color: hsl(60, 89%, 47%);
+    display: block;
+    text-align: center;
+    text-decoration:none;
+    padding:15px;
+}
+.navbar li{
+    float: left;
+}
+.navbar a:hover{
+    background-color: hsl(59, 43%, 43%);
+    color: black;
+}
+main{
+    color: rgb(57, 97, 108);
+    margin:10%;
+}
+.buto{
+    margin-left:145px;
+    padding:20px;
+    border-radius:4em;
+    color: rgb(96, 40, 10);
+    background-color:hsl(194, 27%, 39%);
+}
+.buto:hover{
+    background-color: rgb(222, 172, 86);
+}
+#pp{
+    font-style:italic;
+    text-decoration: wavy;
+}
+#h1{
+    color: beige;
+}
+.aside1{
+    width:20%;
+    float: left;
+    color: hsl(199, 25%, 42%);
+    padding: 20px;
+}
+.aside2{
+    width:30% ;
+    float:left;
+    color: hsl(199, 25%, 42%);
+    padding:20px;
+}
+.image1{
+    border-radius: 30px;
+    float: left;
+    border-image-width: 30px;
+}
+.image2{
+    border-radius: 30px;
+    float: left;
+    border-image-width: 3px;
+}
+.image2:hover{
+   box-shadow:3px 3px 8px blue;
+   cursor: pointer;
+}
+.image1:hover{
+   box-shadow:3px 3px 8px blue;
+     cursor: pointer;
+}
+@media screen and(max-width:600px){
+    aside{100%}
+}
+.primary{
+    width: 200px;
+    float: left;                   
+    margin: 25px;
+    border: 2px solid hsl(48, 100%, 73%);
+    height:350px;
+    background-color:hsl(48, 100%, 73%);
+    color: rgb(45, 46, 43);
+    text-align: center;
+    overflow: scroll;
+    box-sizing:border-box;
+}
+.primary img{
+    border-radius: 25px;
+    box-shadow:6px 3px 7px hsl(185, 25%, 50%);
+}
